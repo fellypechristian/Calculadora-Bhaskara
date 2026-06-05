@@ -71,4 +71,4 @@ if calcular:
 
 st.divider()
 
-st.caption("Projeto educacional simples em Python 3.")
+st.caption("Projeto educacional extensionista em Python 3.")
